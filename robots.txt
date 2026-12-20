@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://opsnexstudio.my/sitemap.xml
